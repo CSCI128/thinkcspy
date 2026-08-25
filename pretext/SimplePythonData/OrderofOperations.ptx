@@ -147,7 +147,4 @@ print((2 ** 3) ** 2)   # use parentheses to force the order you want!
       </choice>
     </choices>
   </exercise>
-  <p>Here are animations for the above expressions:</p>
-  <exercise runestone="se_tq281"/>
-  <exercise runestone="se_tq282"/>
 </section>
