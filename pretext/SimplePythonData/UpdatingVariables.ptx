@@ -14,8 +14,7 @@ x = x + 1
             look a bit strange, remember that executing assignment is a two-step process.  First, evaluate the
             right-hand side expression.  Second, let the variable name on the left-hand side refer to this new
             resulting object.  The fact that <c>x</c> appears on both sides does not matter.  The semantics of the assignment
-            statement makes sure that there is no confusion as to the result.  The visualizer makes this very clear.</p>
-  <exercise runestone="se_updatevar1"/>
+            statement makes sure that there is no confusion as to the result.</p>
   <program xml:id="ch2_sec11_p1" interactive="activecode" language="python">
     <input>
 x = 6        # initialize x
